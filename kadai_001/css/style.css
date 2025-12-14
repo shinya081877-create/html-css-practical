@@ -1,0 +1,151 @@
+body{
+ padding: 0px;
+ margin: 0px;
+ font-family: "Noto Sans JP", sans-serif;
+ font-size: 18px;
+ color:#000000;
+ background-color:#ffffff;
+}
+
+/* ヘッダー作成 */
+nav{
+ display:flex;
+ justify-content: space-between;
+ align-items: center;
+}
+nav a{
+  font-size: 34px;
+  color: #000000;
+  text-decoration: none;
+  align-items: center;
+}
+.menu a{
+  padding:0 30px 0 30px;
+}
+ul{
+  display:flex;
+}
+nav li{
+  font-weight: bold;
+  list-style: none;
+}
+
+/* MyProfileの見出し部分 */
+h1 {
+  margin: 0 0 0 30px;
+  font-size: 34px;
+  border: 1px solid black;
+  padding: 0px 30px;
+}
+
+/* メインビジュアルの画像の大きさ変更 */
+.main-picture{
+  width:100%;
+}
+
+/* プロフィール(About) */
+.about{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+}
+/* 見出しのフォント */
+h2 {
+  margin: 0;
+  padding: 60px 0 40px;
+  text-align: center;
+  font-size: 34px;
+}
+/* Aboutの中身 */
+.about-inner {
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 20px auto;
+  max-width: 960px;
+}
+/* 丸く画像を切り取る */
+.circle {
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+}
+/* プロフィールの説明部分 */
+.content {
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* 名前 */
+.name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.profile-list {
+  display:flex;
+  flex-direction: column;
+}
+
+/* Works */
+/* ポートフォリオ(Works) */
+.works{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+}
+
+.works-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 960px;
+
+}/* Worksの画像と説明部分 */
+.item {
+  margin: 0 10px;
+  padding-bottom: 60px;
+  width: 25%;
+}
+
+
+/* 画像 */
+img {
+  margin: 0 auto;
+  width: 100%;
+}
+
+
+/* フッター */
+footer p {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+/* 横幅が767pxまでの場合 */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 28px;
+  }
+  
+  h2 {
+    padding: 30px 0 20px;
+    font-size: 28px;
+  }
+
+  nav li {
+    margin: 0 10px;
+  }
+
+  nav a {
+    font-size: 21px;
+  }
+
+  .item {
+    width: 100%;
+    text-align: center;
+    padding-bottom: 40px;
+  }
+}
+
